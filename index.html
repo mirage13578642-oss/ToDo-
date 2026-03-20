@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo - Управление задачами</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome 6 (добавляем для иконок) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-theme">
+    <div class="todo-app">
+        <div class="todo-header">
+            <div class="title-section">
+                <i class="fa-regular fa-square-check"></i>
+                <h1>Мои задачи</h1>
+            </div>
+            <button id="themeToggle" class="theme-btn" title="Сменить тему">
+                <i class="fa-solid fa-moon"></i>
+                <i class="fa-solid fa-sun"></i>
+            </button>
+        </div>
+        <p class="subtitle">Лучший день, но не для нас</p>
+
+        <!-- Поле ввода и кнопка добавления -->
+        <div class="add-task-section">
+            <div class="input-group">
+                <i class="fa-regular fa-pen-to-square"></i>
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="Что нужно сделать?"
+                    autocomplete="off"
+                >
+            </div>
+            <button id="addTaskBtn" class="add-btn">
+                <i class="fa-solid fa-plus"></i>
+                <span>Добавить</span>
+            </button>
+        </div>
+
+        <!-- Фильтры -->
+        <div class="filters-section">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fa-regular fa-list"></i>
+                Все
+            </button>
+            <button class="filter-btn" data-filter="active">
+                <i class="fa-regular fa-circle"></i>
+                Активные
+            </button>
+            <button class="filter-btn" data-filter="completed">
+                <i class="fa-regular fa-circle-check"></i>
+                Выполненные
+            </button>
+        </div>
+
+        <!-- Статистика и очистка -->
+        <div class="stats-section">
+            <div class="tasks-counter" id="tasksCounter">
+                <i class="fa-regular fa-flag"></i>
+                <span id="activeCount">0</span> задач осталось
+            </div>
+            <button id="clearCompletedBtn" class="clear-btn">
+                <i class="fa-regular fa-trash-can"></i>
+                Очистить выполненные
+            </button>
+        </div>
+
+        
+        <div class="tasks-list" id="tasksList">
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
